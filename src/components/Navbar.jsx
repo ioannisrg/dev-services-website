@@ -1,12 +1,14 @@
 import { useState } from "react"
-import { FaBars, FaTimes } from "react-icons/fa"
+import { FaBars, FaTimes, FaRocket } from "react-icons/fa"
 
 function Navbar() {
     const [isOpen, setIsOpen] = useState(false)
 
     return (
         <nav className="navbar">
-            <div className="navbar-logo">DevOrbit.</div>
+            <div className="navbar-logo">
+                <FaRocket /> DevOrbit.
+            </div>
 
             <div className="navbar-toggle" onClick={() => setIsOpen(!isOpen)}>
                 {isOpen ? <FaTimes /> : <FaBars />}
