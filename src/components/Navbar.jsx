@@ -16,6 +16,8 @@ function Navbar() {
 
             <ul className={`navbar-links ${isOpen ? "open" : ""}`}>
                 <li><a href="#services" onClick={() => setIsOpen(false)}>Services</a></li>
+                <li><a href="#pricing" onClick={() => setIsOpen(false)}>Pricing</a></li>
+                <li><a href="#portfolio" onClick={() => setIsOpen(false)}>Portfolio</a></li>
                 <li><a href="#about" onClick={() => setIsOpen(false)}>About</a></li>
                 <li><a href="#contact" onClick={() => setIsOpen(false)}>Contact</a></li>
             </ul>

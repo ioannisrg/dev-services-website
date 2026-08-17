@@ -4,6 +4,8 @@ import Services from "./components/Services.jsx";
 import About from "./components/About.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
+import Pricing from "./components/Pricing.jsx";
+import Portfolio from "./components/Portfolio.jsx";
 import "./App.css";
 
 function App(){
@@ -12,6 +14,8 @@ function App(){
       <Navbar />
       <Hero />
       <Services />
+      <Pricing />
+      <Portfolio />
       <About />
       <Contact />
       <Footer />

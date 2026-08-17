@@ -10,7 +10,7 @@ function Contact() {
             id="contact" 
             ref={ref}
         >
-            <h2>Get in Touch</h2>
+            <h2>Get a Free Project Consultation</h2>
             <p>Feel free to reach out through any of these platforms.</p>
             <div className="contact-links">
                 <a href="https://instagram.com/devorbit.cy" target="_blank" rel="noopener noreferrer">

@@ -12,8 +12,8 @@ function Services() {
         >
             <h2>Services</h2>
             <div className="services-cards">
-                <ServiceCard title="Web Development" description="I build fast, responsive websites using React." />
-                <ServiceCard title="Mobile Development" description="I build cross-platform mobile apps with React Native." />
+                <ServiceCard title="Web Development" description="We build fast, responsive websites using React." />
+                <ServiceCard title="Mobile Development" description="We build cross-platform mobile apps with React Native." />
             </div>
         </div>
     )
