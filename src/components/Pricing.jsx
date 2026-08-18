@@ -25,7 +25,7 @@ function Pricing() {
                 <PricingCard
                     title = "Mobile basic"
                     price = "€349"
-                    features = {["Single platform app", "Basic UI design", "1 month support"]} 
+                    features = {["iOS & Android app", "Basic UI design", "1 month support"]} 
                 />
                 <PricingCard
                     title="Mobile Premium" 

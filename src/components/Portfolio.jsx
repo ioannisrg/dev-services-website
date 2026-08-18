@@ -1,3 +1,4 @@
+import devorbitImage from "../assets/devorbit-screenshot.png"
 import useOnScreen from "../hooks/useOnScreen.js"
 import ProjectCard from "./ProjectCard.jsx"
 
@@ -19,6 +20,7 @@ function Portfolio() {
                 <ProjectCard 
                     title="DevOrbit" 
                     description="This very website — a responsive landing page built with React and Vite, showcasing web development services." 
+                    image={devorbitImage}
                 />
             </div>
         </div>
